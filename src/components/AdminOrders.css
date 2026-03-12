@@ -1,0 +1,154 @@
+.admin-orders-view {
+    display: flex;
+    flex-direction: column;
+}
+
+/* KPI Grid */
+.orders-kpi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.orders-kpi-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    border: 1px solid #f0f0f0;
+}
+
+.kpi-label {
+    font-size: 0.75rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.kpi-value {
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    color: #111;
+    font-weight: 600;
+}
+
+/* Transactions Section */
+.orders-sections-header {
+    margin-bottom: 1.5rem;
+}
+
+.orders-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+}
+
+.orders-section-title {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.orders-see-all {
+    font-size: 0.8rem;
+    color: #888;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Order List */
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+.order-item {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    border: 1px solid #f0f0f0;
+}
+
+.order-item-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.order-id {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.order-customer {
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.order-item-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.4rem;
+}
+
+.order-amount {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.order-status-pill {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-shipped {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-delivered {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Load More Button */
+.orders-load-more {
+    width: 100%;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #111;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.orders-load-more:hover {
+    background-color: #f7f7f7;
+}

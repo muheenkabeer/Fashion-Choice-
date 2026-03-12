@@ -1,0 +1,146 @@
+.editorial-trending-sections {
+    display: flex;
+    flex-direction: column;
+}
+
+.editorial-block {
+    padding: 8rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 500px;
+    justify-content: center;
+}
+
+.dark-block {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.light-block {
+    background-color: var(--secondary);
+    color: var(--primary);
+    padding: 8rem 1.5rem;
+}
+
+.editorial-text-center {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    position: relative;
+    z-index: 10;
+}
+
+.editorial-supertitle {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.text-gold {
+    color: var(--accent);
+}
+
+.text-white {
+    color: #ffffff;
+}
+
+.text-dark {
+    color: var(--primary);
+}
+
+.editorial-headline {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    line-height: 1.15;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.editorial-subtext {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    max-width: 500px;
+    margin-top: 0.5rem;
+}
+
+.editorial-image-full {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.editorial-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.editorial-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.editorial-image-full img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.editorial-link-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+    margin-top: 2rem;
+}
+
+.editorial-cta-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: none;
+    border: none;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.3rem;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.editorial-cta-link:hover {
+    opacity: 0.6;
+}
+
+@media (min-width: 768px) {
+    .editorial-headline {
+        font-size: 4rem;
+    }
+    
+    .editorial-block {
+        padding: 10rem 2rem;
+        min-height: 600px;
+    }
+}

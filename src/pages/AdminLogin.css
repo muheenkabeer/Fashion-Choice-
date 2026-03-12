@@ -1,0 +1,90 @@
+.admin-login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary);
+    color: var(--text-light);
+}
+
+.admin-login-container {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 4rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 450px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.admin-login-header {
+    margin-bottom: 2.5rem;
+}
+
+.lock-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(201, 162, 39, 0.1);
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.admin-login-header h2 {
+    font-family: var(--font-body);
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.admin-login-header p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.admin-login-form {
+    text-align: left;
+}
+
+.admin-login-form .form-group label {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.admin-login-form input {
+    width: 100%;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-light);
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-family: var(--font-body);
+}
+
+.admin-login-form input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.error-message {
+    color: #ff4d4f;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.back-to-store-btn {
+    margin-top: 2rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.back-to-store-btn:hover {
+    color: var(--accent);
+}
